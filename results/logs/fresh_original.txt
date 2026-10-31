@@ -1,0 +1,415 @@
+# validate.R run in a `git archive` copy of commit 6704a4b977e530c7d8689b5c767420fcae751199 extracted OUTSIDE the lane
+# (<GIT_ARCHIVE_COPY>/metavoi-reproducible, empty cache/), METAVOI_RLIB=<LANE>/Rlib. summary.csv byte-identical to the lane run.
+##### fresh_original.meta
+START 2026-10-31T11:43:08.8374530+00:00 freeGB=6.33679962158203
+END 2026-10-31T11:59:12.8181447+00:00 elapsed_s=963.9439118 exit=1
+
+##### fresh_original.log
+     Package LibPath                                Item             
+[1,] "voi"   "<LANE>/Rlib" "chemo_cea"      
+[2,] "voi"   "<LANE>/Rlib" "chemo_cea_501"  
+[3,] "voi"   "<LANE>/Rlib" "chemo_constants"
+[4,] "voi"   "<LANE>/Rlib" "chemo_evsi_or"  
+[5,] "voi"   "<LANE>/Rlib" "chemo_nb"       
+[6,] "voi"   "<LANE>/Rlib" "chemo_pars"     
+     Title                                  
+[1,] "Chemotherapy cost-effectiveness model"
+[2,] "Chemotherapy cost-effectiveness model"
+[3,] "Chemotherapy cost-effectiveness model"
+[4,] "Chemotherapy cost-effectiveness model"
+[5,] "Chemotherapy cost-effectiveness model"
+[6,] "Chemotherapy cost-effectiveness model"
+TIER A exact: 428890/433017
+TIER A display: 8211/8550
+TIER B closed form: 3702/3800
+TIER C voi/BCEA methods: 95/95
+TIER D structural: 6752/6767
+TIER D specification: 0/46
+TIER D inputs: 395/398
+TOTAL: 448045/452673
+
+##### fresh_original.log.err
+Registered S3 method overwritten by 'BCEA':
+  method     from
+  plot.evppi voi 
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G000
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G001
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G002
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G003
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G004
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G005
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G006
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G007
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G008
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G009
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G010
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G011
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G012
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G013
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G014
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G015
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G016
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G017
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G018
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G019
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G020
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G021
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G022
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G023
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G024
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G025
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G026
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G027
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G028
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G029
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G030
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G031
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G032
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G033
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G034
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G035
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G036
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G037
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G038
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G039
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G040
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G041
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G042
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G043
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G044
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G045
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G046
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G047
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G048
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G049
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G050
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G051
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G052
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G053
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G054
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G055
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G056
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G057
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G058
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G059
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G060
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G061
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G062
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G063
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G064
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G065
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G066
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G067
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G068
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G069
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G070
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G071
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G072
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G073
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G074
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G075
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G076
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G077
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G078
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G079
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G080
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G081
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G082
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G083
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G084
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G085
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G086
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G087
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G088
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G089
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G090
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G091
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G092
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G093
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G094
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G095
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G096
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G097
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G098
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G099
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G100
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G101
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G102
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G103
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G104
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G105
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G106
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G107
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G108
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G109
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G110
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G111
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G112
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G113
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G114
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G115
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G116
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G117
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G118
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G119
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G120
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G121
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G122
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G123
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G124
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G125
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G126
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G127
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G128
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G129
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G130
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G131
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G132
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G133
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G134
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G135
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G136
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G137
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G138
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G139
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G140
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G141
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G142
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G143
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G144
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G145
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G146
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G147
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G148
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G149
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G150
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G151
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G152
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G153
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G154
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G155
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G156
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G157
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G158
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G159
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G160
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G161
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G162
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G163
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G164
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G165
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G166
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G167
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G168
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G169
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G170
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G171
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G172
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G173
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G174
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G175
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G176
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G177
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G178
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G179
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared E_bcg
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared E_statin
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared E_sglt2
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared P_h25
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared P_pop1e6
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared P_pop25e4
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared P_bcg_study
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared P_egger_study
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared W_summary
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared W_study
+k should be a vector of length > 1, otherwise plots will be empty.
