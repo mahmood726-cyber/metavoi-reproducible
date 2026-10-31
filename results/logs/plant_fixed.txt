@@ -1,0 +1,864 @@
+##### plant_fixed.meta
+START 2026-10-31T10:26:56.1813686+00:00 freeGB=5.39883422851563
+END 2026-10-31T10:33:34.2104192+00:00 elapsed_s=398.0085966 exit=0
+
+##### plant_fixed.log
+     Package LibPath                                Item             
+[1,] "voi"   "<LANE>/Rlib" "chemo_cea"      
+[2,] "voi"   "<LANE>/Rlib" "chemo_cea_501"  
+[3,] "voi"   "<LANE>/Rlib" "chemo_constants"
+[4,] "voi"   "<LANE>/Rlib" "chemo_evsi_or"  
+[5,] "voi"   "<LANE>/Rlib" "chemo_nb"       
+[6,] "voi"   "<LANE>/Rlib" "chemo_pars"     
+     Title                                  
+[1,] "Chemotherapy cost-effectiveness model"
+[2,] "Chemotherapy cost-effectiveness model"
+[3,] "Chemotherapy cost-effectiveness model"
+[4,] "Chemotherapy cost-effectiveness model"
+[5,] "Chemotherapy cost-effectiveness model"
+[6,] "Chemotherapy cost-effectiveness model"
+TIER A exact: 433016/433016
+TIER A display: 8550/8550
+TIER B closed form: 3740/3800
+TIER C voi/BCEA methods: 95/95
+TIER D structural: 6767/6767
+TIER D specification: 3/46
+TIER D inputs: 398/398
+TOTAL: 452569/452672
+     Package LibPath                                Item             
+[1,] "voi"   "<LANE>/Rlib" "chemo_cea"      
+[2,] "voi"   "<LANE>/Rlib" "chemo_cea_501"  
+[3,] "voi"   "<LANE>/Rlib" "chemo_constants"
+[4,] "voi"   "<LANE>/Rlib" "chemo_evsi_or"  
+[5,] "voi"   "<LANE>/Rlib" "chemo_nb"       
+[6,] "voi"   "<LANE>/Rlib" "chemo_pars"     
+     Title                                  
+[1,] "Chemotherapy cost-effectiveness model"
+[2,] "Chemotherapy cost-effectiveness model"
+[3,] "Chemotherapy cost-effectiveness model"
+[4,] "Chemotherapy cost-effectiveness model"
+[5,] "Chemotherapy cost-effectiveness model"
+[6,] "Chemotherapy cost-effectiveness model"
+TIER A exact: 433015/433016
+TIER A display: 8550/8550
+TIER B closed form: 3740/3800
+TIER C voi/BCEA methods: 95/95
+TIER D structural: 6767/6767
+TIER D specification: 3/46
+TIER D inputs: 398/398
+TOTAL: 452568/452672
+PLANTED evsi: FAIL detected; 104 failing checks; target 1/1 failed
+     Package LibPath                                Item             
+[1,] "voi"   "<LANE>/Rlib" "chemo_cea"      
+[2,] "voi"   "<LANE>/Rlib" "chemo_cea_501"  
+[3,] "voi"   "<LANE>/Rlib" "chemo_constants"
+[4,] "voi"   "<LANE>/Rlib" "chemo_evsi_or"  
+[5,] "voi"   "<LANE>/Rlib" "chemo_nb"       
+[6,] "voi"   "<LANE>/Rlib" "chemo_pars"     
+     Title                                  
+[1,] "Chemotherapy cost-effectiveness model"
+[2,] "Chemotherapy cost-effectiveness model"
+[3,] "Chemotherapy cost-effectiveness model"
+[4,] "Chemotherapy cost-effectiveness model"
+[5,] "Chemotherapy cost-effectiveness model"
+[6,] "Chemotherapy cost-effectiveness model"
+TIER A exact: 430737/430737
+TIER A display: 8505/8505
+TIER B closed form: 3720/3780
+TIER C voi/BCEA methods: 95/95
+TIER D structural: 6732/6732
+TIER D specification: 3/46
+TIER D inputs: 396/398
+TOTAL: 450188/450293
+PLANTED missing: FAIL detected; 105 failing checks; target 1/1 failed
+     Package LibPath                                Item             
+[1,] "voi"   "<LANE>/Rlib" "chemo_cea"      
+[2,] "voi"   "<LANE>/Rlib" "chemo_cea_501"  
+[3,] "voi"   "<LANE>/Rlib" "chemo_constants"
+[4,] "voi"   "<LANE>/Rlib" "chemo_evsi_or"  
+[5,] "voi"   "<LANE>/Rlib" "chemo_nb"       
+[6,] "voi"   "<LANE>/Rlib" "chemo_pars"     
+     Title                                  
+[1,] "Chemotherapy cost-effectiveness model"
+[2,] "Chemotherapy cost-effectiveness model"
+[3,] "Chemotherapy cost-effectiveness model"
+[4,] "Chemotherapy cost-effectiveness model"
+[5,] "Chemotherapy cost-effectiveness model"
+[6,] "Chemotherapy cost-effectiveness model"
+TIER A exact: 433015/433016
+TIER A display: 8550/8550
+TIER B closed form: 3740/3800
+TIER C voi/BCEA methods: 95/95
+TIER D structural: 6767/6767
+TIER D specification: 3/46
+TIER D inputs: 398/398
+TOTAL: 452568/452672
+PLANTED grade: FAIL detected; 104 failing checks; target 1/1 failed
+
+##### plant_fixed.log.err
+Registered S3 method overwritten by 'BCEA':
+  method     from
+  plot.evppi voi 
+Compared G000
+Compared G001
+Compared G002
+Compared G003
+Compared G004
+Compared G005
+Compared G006
+Compared G007
+Compared G008
+Compared G009
+Compared G010
+Compared G011
+Compared G012
+Compared G013
+Compared G014
+Compared G015
+Compared G016
+Compared G017
+Compared G018
+Compared G019
+Compared G020
+Compared G021
+Compared G022
+Compared G023
+Compared G024
+Compared G025
+Compared G026
+Compared G027
+Compared G028
+Compared G029
+Compared G030
+Compared G031
+Compared G032
+Compared G033
+Compared G034
+Compared G035
+Compared G036
+Compared G037
+Compared G038
+Compared G039
+Compared G040
+Compared G041
+Compared G042
+Compared G043
+Compared G044
+Compared G045
+Compared G046
+Compared G047
+Compared G048
+Compared G049
+Compared G050
+Compared G051
+Compared G052
+Compared G053
+Compared G054
+Compared G055
+Compared G056
+Compared G057
+Compared G058
+Compared G059
+Compared G060
+Compared G061
+Compared G062
+Compared G063
+Compared G064
+Compared G065
+Compared G066
+Compared G067
+Compared G068
+Compared G069
+Compared G070
+Compared G071
+Compared G072
+Compared G073
+Compared G074
+Compared G075
+Compared G076
+Compared G077
+Compared G078
+Compared G079
+Compared G080
+Compared G081
+Compared G082
+Compared G083
+Compared G084
+Compared G085
+Compared G086
+Compared G087
+Compared G088
+Compared G089
+Compared G090
+Compared G091
+Compared G092
+Compared G093
+Compared G094
+Compared G095
+Compared G096
+Compared G097
+Compared G098
+Compared G099
+Compared G100
+Compared G101
+Compared G102
+Compared G103
+Compared G104
+Compared G105
+Compared G106
+Compared G107
+Compared G108
+Compared G109
+Compared G110
+Compared G111
+Compared G112
+Compared G113
+Compared G114
+Compared G115
+Compared G116
+Compared G117
+Compared G118
+Compared G119
+Compared G120
+Compared G121
+Compared G122
+Compared G123
+Compared G124
+Compared G125
+Compared G126
+Compared G127
+Compared G128
+Compared G129
+Compared G130
+Compared G131
+Compared G132
+Compared G133
+Compared G134
+Compared G135
+Compared G136
+Compared G137
+Compared G138
+Compared G139
+Compared G140
+Compared G141
+Compared G142
+Compared G143
+Compared G144
+Compared G145
+Compared G146
+Compared G147
+Compared G148
+Compared G149
+Compared G150
+Compared G151
+Compared G152
+Compared G153
+Compared G154
+Compared G155
+Compared G156
+Compared G157
+Compared G158
+Compared G159
+Compared G160
+Compared G161
+Compared G162
+Compared G163
+Compared G164
+Compared G165
+Compared G166
+Compared G167
+Compared G168
+Compared G169
+Compared G170
+Compared G171
+Compared G172
+Compared G173
+Compared G174
+Compared G175
+Compared G176
+Compared G177
+Compared G178
+Compared G179
+Compared E_bcg
+Compared E_statin
+Compared E_sglt2
+Compared P_h25
+Compared P_pop1e6
+Compared P_pop25e4
+Compared P_bcg_study
+Compared P_egger_study
+Compared W_summary
+Compared W_study
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G000
+Compared G001
+Compared G002
+Compared G003
+Compared G004
+Compared G005
+Compared G006
+Compared G007
+Compared G008
+Compared G009
+Compared G010
+Compared G011
+Compared G012
+Compared G013
+Compared G014
+Compared G015
+Compared G016
+Compared G017
+Compared G018
+Compared G019
+Compared G020
+Compared G021
+Compared G022
+Compared G023
+Compared G024
+Compared G025
+Compared G026
+Compared G027
+Compared G028
+Compared G029
+Compared G030
+Compared G031
+Compared G032
+Compared G033
+Compared G034
+Compared G035
+Compared G036
+Compared G037
+Compared G038
+Compared G039
+Compared G040
+Compared G041
+Compared G042
+Compared G043
+Compared G044
+Compared G045
+Compared G046
+Compared G047
+Compared G048
+Compared G049
+Compared G050
+Compared G051
+Compared G052
+Compared G053
+Compared G054
+Compared G055
+Compared G056
+Compared G057
+Compared G058
+Compared G059
+Compared G060
+Compared G061
+Compared G062
+Compared G063
+Compared G064
+Compared G065
+Compared G066
+Compared G067
+Compared G068
+Compared G069
+Compared G070
+Compared G071
+Compared G072
+Compared G073
+Compared G074
+Compared G075
+Compared G076
+Compared G077
+Compared G078
+Compared G079
+Compared G080
+Compared G081
+Compared G082
+Compared G083
+Compared G084
+Compared G085
+Compared G086
+Compared G087
+Compared G088
+Compared G089
+Compared G090
+Compared G091
+Compared G092
+Compared G093
+Compared G094
+Compared G095
+Compared G096
+Compared G097
+Compared G098
+Compared G099
+Compared G100
+Compared G101
+Compared G102
+Compared G103
+Compared G104
+Compared G105
+Compared G106
+Compared G107
+Compared G108
+Compared G109
+Compared G110
+Compared G111
+Compared G112
+Compared G113
+Compared G114
+Compared G115
+Compared G116
+Compared G117
+Compared G118
+Compared G119
+Compared G120
+Compared G121
+Compared G122
+Compared G123
+Compared G124
+Compared G125
+Compared G126
+Compared G127
+Compared G128
+Compared G129
+Compared G130
+Compared G131
+Compared G132
+Compared G133
+Compared G134
+Compared G135
+Compared G136
+Compared G137
+Compared G138
+Compared G139
+Compared G140
+Compared G141
+Compared G142
+Compared G143
+Compared G144
+Compared G145
+Compared G146
+Compared G147
+Compared G148
+Compared G149
+Compared G150
+Compared G151
+Compared G152
+Compared G153
+Compared G154
+Compared G155
+Compared G156
+Compared G157
+Compared G158
+Compared G159
+Compared G160
+Compared G161
+Compared G162
+Compared G163
+Compared G164
+Compared G165
+Compared G166
+Compared G167
+Compared G168
+Compared G169
+Compared G170
+Compared G171
+Compared G172
+Compared G173
+Compared G174
+Compared G175
+Compared G176
+Compared G177
+Compared G178
+Compared G179
+Compared E_bcg
+Compared E_statin
+Compared E_sglt2
+Compared P_h25
+Compared P_pop1e6
+Compared P_pop25e4
+Compared P_bcg_study
+Compared P_egger_study
+Compared W_summary
+Compared W_study
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G000
+Compared G001
+Compared G002
+Compared G003
+Compared G004
+Compared G005
+Compared G006
+Compared G007
+Compared G008
+Compared G009
+Compared G010
+Compared G011
+Compared G012
+Compared G013
+Compared G014
+Compared G015
+Compared G016
+Compared G017
+Compared G018
+Compared G019
+Compared G020
+Compared G021
+Compared G022
+Compared G023
+Compared G024
+Compared G025
+Compared G026
+Compared G027
+Compared G028
+Compared G029
+Compared G030
+Compared G031
+Compared G032
+Compared G033
+Compared G034
+Compared G035
+Compared G036
+Compared G037
+Compared G038
+Compared G039
+Compared G040
+Compared G041
+Compared G042
+Compared G043
+Compared G044
+Compared G045
+Compared G046
+Compared G047
+Compared G048
+Compared G049
+Compared G050
+Compared G051
+Compared G052
+Compared G053
+Compared G054
+Compared G055
+Compared G056
+Compared G057
+Compared G058
+Compared G059
+Compared G060
+Compared G061
+Compared G062
+Compared G063
+Compared G064
+Compared G065
+Compared G066
+Compared G067
+Compared G068
+Compared G069
+Compared G070
+Compared G071
+Compared G072
+Compared G073
+Compared G074
+Compared G075
+Compared G076
+Compared G077
+Compared G078
+Compared G079
+Compared G080
+Compared G081
+Compared G082
+Compared G083
+Compared G084
+Compared G085
+Compared G086
+Compared G087
+Compared G088
+Compared G089
+Compared G090
+Compared G091
+Compared G092
+Compared G093
+Compared G094
+Compared G095
+Compared G096
+Compared G097
+Compared G098
+Compared G099
+Compared G101
+Compared G102
+Compared G103
+Compared G104
+Compared G105
+Compared G106
+Compared G107
+Compared G108
+Compared G109
+Compared G110
+Compared G111
+Compared G112
+Compared G113
+Compared G114
+Compared G115
+Compared G116
+Compared G117
+Compared G118
+Compared G119
+Compared G120
+Compared G121
+Compared G122
+Compared G123
+Compared G124
+Compared G125
+Compared G126
+Compared G127
+Compared G128
+Compared G129
+Compared G130
+Compared G131
+Compared G132
+Compared G133
+Compared G134
+Compared G135
+Compared G136
+Compared G137
+Compared G138
+Compared G139
+Compared G140
+Compared G141
+Compared G142
+Compared G143
+Compared G144
+Compared G145
+Compared G146
+Compared G147
+Compared G148
+Compared G149
+Compared G150
+Compared G151
+Compared G152
+Compared G153
+Compared G154
+Compared G155
+Compared G156
+Compared G157
+Compared G158
+Compared G159
+Compared G160
+Compared G161
+Compared G162
+Compared G163
+Compared G164
+Compared G165
+Compared G166
+Compared G167
+Compared G168
+Compared G169
+Compared G170
+Compared G171
+Compared G172
+Compared G173
+Compared G174
+Compared G175
+Compared G176
+Compared G177
+Compared G178
+Compared G179
+Compared E_bcg
+Compared E_statin
+Compared E_sglt2
+Compared P_h25
+Compared P_pop1e6
+Compared P_pop25e4
+Compared P_bcg_study
+Compared P_egger_study
+Compared W_summary
+Compared W_study
+k should be a vector of length > 1, otherwise plots will be empty.
+Compared G000
+Compared G001
+Compared G002
+Compared G003
+Compared G004
+Compared G005
+Compared G006
+Compared G007
+Compared G008
+Compared G009
+Compared G010
+Compared G011
+Compared G012
+Compared G013
+Compared G014
+Compared G015
+Compared G016
+Compared G017
+Compared G018
+Compared G019
+Compared G020
+Compared G021
+Compared G022
+Compared G023
+Compared G024
+Compared G025
+Compared G026
+Compared G027
+Compared G028
+Compared G029
+Compared G030
+Compared G031
+Compared G032
+Compared G033
+Compared G034
+Compared G035
+Compared G036
+Compared G037
+Compared G038
+Compared G039
+Compared G040
+Compared G041
+Compared G042
+Compared G043
+Compared G044
+Compared G045
+Compared G046
+Compared G047
+Compared G048
+Compared G049
+Compared G050
+Compared G051
+Compared G052
+Compared G053
+Compared G054
+Compared G055
+Compared G056
+Compared G057
+Compared G058
+Compared G059
+Compared G060
+Compared G061
+Compared G062
+Compared G063
+Compared G064
+Compared G065
+Compared G066
+Compared G067
+Compared G068
+Compared G069
+Compared G070
+Compared G071
+Compared G072
+Compared G073
+Compared G074
+Compared G075
+Compared G076
+Compared G077
+Compared G078
+Compared G079
+Compared G080
+Compared G081
+Compared G082
+Compared G083
+Compared G084
+Compared G085
+Compared G086
+Compared G087
+Compared G088
+Compared G089
+Compared G090
+Compared G091
+Compared G092
+Compared G093
+Compared G094
+Compared G095
+Compared G096
+Compared G097
+Compared G098
+Compared G099
+Compared G100
+Compared G101
+Compared G102
+Compared G103
+Compared G104
+Compared G105
+Compared G106
+Compared G107
+Compared G108
+Compared G109
+Compared G110
+Compared G111
+Compared G112
+Compared G113
+Compared G114
+Compared G115
+Compared G116
+Compared G117
+Compared G118
+Compared G119
+Compared G120
+Compared G121
+Compared G122
+Compared G123
+Compared G124
+Compared G125
+Compared G126
+Compared G127
+Compared G128
+Compared G129
+Compared G130
+Compared G131
+Compared G132
+Compared G133
+Compared G134
+Compared G135
+Compared G136
+Compared G137
+Compared G138
+Compared G139
+Compared G140
+Compared G141
+Compared G142
+Compared G143
+Compared G144
+Compared G145
+Compared G146
+Compared G147
+Compared G148
+Compared G149
+Compared G150
+Compared G151
+Compared G152
+Compared G153
+Compared G154
+Compared G155
+Compared G156
+Compared G157
+Compared G158
+Compared G159
+Compared G160
+Compared G161
+Compared G162
+Compared G163
+Compared G164
+Compared G165
+Compared G166
+Compared G167
+Compared G168
+Compared G169
+Compared G170
+Compared G171
+Compared G172
+Compared G173
+Compared G174
+Compared G175
+Compared G176
+Compared G177
+Compared G178
+Compared G179
+Compared E_bcg
+Compared E_statin
+Compared E_sglt2
+Compared P_h25
+Compared P_pop1e6
+Compared P_pop25e4
+Compared P_bcg_study
+Compared P_egger_study
+Compared W_summary
+Compared W_study
+k should be a vector of length > 1, otherwise plots will be empty.

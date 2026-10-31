@@ -1,0 +1,9 @@
+##### cap_original_study.meta
+START 2026-10-31T09:11:34.8272367+00:00 freeGB=4.52346420288086
+END 2026-10-31T09:11:42.4578095+00:00 elapsed_s=7.616258 exit=0
+
+##### cap_original_study.log
+{"runs":4,"runs_with_alerts":0,"errors":0,"wall_seconds":7.1398421,"G000_plot_keys":[]}
+
+##### cap_original_study.log.err
+Completed 4/4

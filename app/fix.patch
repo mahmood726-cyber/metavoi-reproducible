@@ -1,0 +1,194 @@
+diff --git a/app/metavoi.html b/app/metavoi.html
+--- a/app/metavoi.html
++++ b/app/metavoi.html
+@@ -481,7 +481,7 @@
+       </div>
+       <div class="form-row">
+         <div class="form-group">
+-          <label for="inp-within-var">Typical within-study variance</label>
++          <label for="inp-within-var">Per-patient outcome variance (&sigma;&sup2;; a trial of N patients has variance &sigma;&sup2;/N)</label>
+           <input type="number" id="inp-within-var" step="any" min="0" placeholder="0.0441">
+         </div>
+       </div>
+@@ -490,14 +490,14 @@
+     <!-- Study-level inputs -->
+     <div id="studyInputs" style="display:none;">
+       <div class="form-group">
+-        <label for="inp-studydata">Study data (yi, vi, label per line)</label>
++        <label for="inp-studydata">Study data (yi, vi, n[, label] per line)</label>
+         <textarea class="study-data" id="inp-studydata" placeholder="e.g.
+--0.89, 0.17, Study A
+--0.43, 0.06, Study B
+--1.35, 0.25, Study C"></textarea>
++-0.89, 0.17, 400, Study A
++-0.43, 0.06, 900, Study B
++-1.35, 0.25, 150, Study C"></textarea>
+       </div>
+       <p style="font-size:0.82rem; color:var(--muted); margin-top:0.3rem;">
+-        Paste CSV: effect_size, variance, label (one study per line). The app will compute pooled estimates.
++        Paste CSV: yi, vi, n[, label] (n = total patients; one study per line). The app will compute pooled estimates.
+       </p>
+     </div>
+   </div>
+@@ -515,7 +515,7 @@
+       </div>
+       <div class="form-group">
+         <label for="inp-horizon">Time horizon (years)</label>
+-        <input type="number" id="inp-horizon" step="any" min="0.1" placeholder="20">
++        <input type="number" id="inp-horizon" step="any" min="1" placeholder="20">
+       </div>
+     </div>
+     <div class="form-row">
+@@ -695,19 +695,34 @@
+   }
+ 
+   function normalCDF(x) {
+-    // Abramowitz & Stegun approximation 26.2.17
+-    const a1 = 0.254829592;
+-    const a2 = -0.284496736;
+-    const a3 = 1.421413741;
+-    const a4 = -1.453152027;
+-    const a5 = 1.061405429;
+-    const p = 0.3275911;
+-
+-    const sign = x < 0 ? -1 : 1;
+-    const absX = Math.abs(x);
+-    const t = 1.0 / (1.0 + p * absX);
+-    const y = 1.0 - (((((a5 * t + a4) * t) + a3) * t + a2) * t + a1) * t * Math.exp(-absX * absX / 2);
+-    return 0.5 * (1.0 + sign * y);
++    // Phi(x) = erfc(-x / sqrt(2)) / 2. Rational approximations from
++    // W. J. Cody (1969), Mathematics of Computation 23, 631-637.
++    const y = Math.abs(x) / Math.SQRT2;
++    if (Number.isNaN(y)) return NaN;
++    if (y === Infinity) return x < 0 ? 0 : 1;
++    let erfc;
++    if (y <= 0.46875) {
++      const a = [3.16112374387056560, 113.864154151050156, 377.485237685302021, 3209.37758913846947, 0.185777706184603153];
++      const b = [23.6012909523441209, 244.024637934444173, 1282.61652607737228, 2844.23683343917062];
++      const yy = y * y;
++      let num = a[4] * yy, den = yy;
++      for (let i = 0; i < 3; i++) { num = (num + a[i]) * yy; den = (den + b[i]) * yy; }
++      erfc = 1 - y * (num + a[3]) / (den + b[3]);
++    } else if (y <= 4) {
++      const c = [0.564188496988670089, 8.88314979438837594, 66.1191906371416295, 298.635138197400131, 881.952221241769090, 1712.04761263407058, 2051.07837782607147, 1230.33935479799725, 2.15311535474403846e-8];
++      const d = [15.7449261107098347, 117.693950891312499, 537.181101862009858, 1621.38957456669019, 3290.79923573345963, 4362.61909014324716, 3439.36767414372164, 1230.33935480374942];
++      let num = c[8] * y, den = y;
++      for (let i = 0; i < 7; i++) { num = (num + c[i]) * y; den = (den + d[i]) * y; }
++      erfc = Math.exp(-y * y) * (num + c[7]) / (den + d[7]);
++    } else {
++      const p = [0.305326634961232344, 0.360344899949804439, 0.125781726111229246, 0.0160837851487422766, 0.000658749161529837803, 0.0163153871373020978];
++      const q = [2.56852019228982242, 1.87295284992346047, 0.527905102951428412, 0.0605183413124413191, 0.00233520497626869185];
++      const yy = 1 / (y * y);
++      let num = p[5] * yy, den = yy;
++      for (let i = 0; i < 4; i++) { num = (num + p[i]) * yy; den = (den + q[i]) * yy; }
++      erfc = Math.exp(-y * y) * (1 / Math.sqrt(Math.PI) - yy * (num + p[4]) / (den + q[4])) / y;
++    }
++    return x < 0 ? 0.5 * erfc : 1 - 0.5 * erfc;
+   }
+ 
+   // -------------------------------------------------------------------
+@@ -775,16 +790,11 @@
+ 
+   /** EVPPI for theta and tau2 */
+   function computeEvppi(theta, se, tau2, mcid, nSim, seed) {
+-    const rng = xoshiro128ss(seed);
+     const totalVar = se * se + tau2;
+     const totalSD = Math.sqrt(totalVar);
+ 
+-    // Full EVPI computation
++    // Full EVPI uses the same normal deviates as EVPPI(theta).
+     const draws = new Float64Array(nSim);
+-    for (let i = 0; i < nSim; i++) {
+-      draws[i] = theta + totalSD * rng.nextGaussian();
+-    }
+-    const evpiFull = computeEvpi(draws, mcid);
+ 
+     // EVPPI for theta: if we knew the true theta perfectly, remaining uncertainty is only from tau2
+     // Simulate true theta, then decision with perfect knowledge of theta
+@@ -792,11 +802,14 @@
+     let sumPerfectTheta = 0;
+     let sumCurrentTheta = 0;
+     for (let i = 0; i < nSim; i++) {
+-      const trueTheta = theta + se * rng2.nextGaussian();
++      const z = rng2.nextGaussian();
++      const trueTheta = theta + se * z;
++      draws[i] = theta + totalSD * z;
+       const nbTreat = mcid - trueTheta;
+       sumPerfectTheta += Math.max(nbTreat, 0);
+       sumCurrentTheta += nbTreat;
+     }
++    const evpiFull = computeEvpi(draws, mcid);
+     const evppiTheta = (sumPerfectTheta / nSim) - Math.max(sumCurrentTheta / nSim, 0);
+ 
+     // EVPPI for tau2: if we knew the true tau2 perfectly
+@@ -1127,7 +1140,7 @@
+ 
+       for (var mi = 0; mi < nMCSub; mi++) {
+         // Simulate trial observation
+-        var yNew = theta + Math.sqrt(trialVar + tau2) * rng.nextGaussian();
++        var yNew = theta + Math.sqrt(trialVar + predVar) * rng.nextGaussian();
+ 
+         // Bayesian update
+         var priorPrec = 1 / predVar;
+@@ -1269,8 +1282,9 @@
+       const yi = parseFloat(parts[0].trim());
+       const vi = parseFloat(parts[1].trim());
+       if (!Number.isFinite(yi) || !Number.isFinite(vi) || vi <= 0) continue;
+-      const label = parts.length >= 3 ? parts.slice(2).join(",").trim() : ("Study " + (studies.length + 1));
+-      studies.push({ yi, vi, label });
++      const n = parts.length >= 3 ? Number(parts[2].trim()) : NaN;
++      const label = parts.length >= 4 ? parts.slice(3).join(",").trim() : ("Study " + (studies.length + 1));
++      studies.push({ yi, vi, n, label });
+     }
+     return studies;
+   }
+@@ -1302,8 +1316,8 @@
+     const theta = wRE.reduce(function(acc, wi, i) { return acc + wi * studies[i].yi; }, 0) / sumWRE;
+     const se = Math.sqrt(1 / sumWRE);
+ 
+-    // Typical within-study variance (harmonic mean of vi)
+-    const withinVar = k / studies.reduce(function(acc, s) { return acc + 1 / s.vi; }, 0);
++    // Per-patient variance calibrated from study sizes and precisions
++    const withinVar = studies.reduce(function(acc, s) { return acc + s.n; }, 0) / studies.reduce(function(acc, s) { return acc + 1 / s.vi; }, 0);
+ 
+     return { theta, se, tau2, k, withinVar };
+   }
+@@ -1426,6 +1440,7 @@
+       const raw = document.getElementById("inp-studydata").value;
+       const studies = parseStudyData(raw);
+       if (studies.length < 2) return { error: "Need at least 2 studies with valid yi, vi values." };
++      if (studies.some(function(s) { return !Number.isFinite(s.n) || s.n <= 0; })) return { error: "Trial planning needs study sizes: enter yi, vi, n[, label] per line." };
+       const ma = metaAnalyze(studies);
+       if (!ma) return { error: "Meta-analysis computation failed." };
+       theta = ma.theta;
+@@ -1437,25 +1452,25 @@
+       theta = parseFloat(document.getElementById("inp-theta").value);
+       se = parseFloat(document.getElementById("inp-se").value);
+       tau2 = parseFloat(document.getElementById("inp-tau2").value);
+-      k = parseInt(document.getElementById("inp-k").value, 10);
++      k = Number(document.getElementById("inp-k").value);
+       withinVar = parseFloat(document.getElementById("inp-within-var").value);
+ 
+       if (!Number.isFinite(theta)) return { error: "Pooled effect (theta) is required." };
+       if (!Number.isFinite(se) || se <= 0) return { error: "SE must be a positive number." };
+       if (!Number.isFinite(tau2) || tau2 < 0) return { error: "tau2 must be non-negative." };
+-      if (!Number.isFinite(k) || k < 1) return { error: "k must be at least 1." };
++      if (!Number.isInteger(k) || k < 1) return { error: "k must be at least 1." };
+       if (!Number.isFinite(withinVar) || withinVar <= 0) return { error: "Within-study variance must be positive." };
+     }
+ 
+     const mcid = parseFloat(document.getElementById("inp-mcid").value);
+-    const population = parseInt(document.getElementById("inp-pop").value, 10);
++    const population = Number(document.getElementById("inp-pop").value);
+     const horizon = parseFloat(document.getElementById("inp-horizon").value);
+     const costPerPatient = parseFloat(document.getElementById("inp-cost").value);
+     const discount = parseFloat(document.getElementById("inp-discount").value);
+ 
+     if (!Number.isFinite(mcid)) return { error: "MCID is required." };
+-    if (!Number.isFinite(population) || population < 1) return { error: "Population must be at least 1." };
+-    if (!Number.isFinite(horizon) || horizon <= 0) return { error: "Time horizon must be positive." };
++    if (!Number.isInteger(population) || population < 1) return { error: "Population must be a whole number of at least 1." };
++    if (!Number.isFinite(horizon) || horizon < 1) return { error: "Time horizon must be at least 1 year (annual discounting over whole years)." };
+     if (!Number.isFinite(costPerPatient) || costPerPatient < 0) return { error: "Cost per patient must be non-negative." };
+     if (!Number.isFinite(discount) || discount < 0) return { error: "Discount rate must be non-negative." };
+ 

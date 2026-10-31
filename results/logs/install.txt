@@ -1,0 +1,257 @@
+##### install.meta
+START 2026-10-31T09:06:20.1249903+00:00 freeGB=5.33576202392578
+
+END 2026-10-31T09:07:04.2561435+00:00 elapsed_s=44.0781493 exit=0
+
+
+##### install.log
+package 'plotrix' successfully unpacked and MD5 sums checked
+
+package 'backports' successfully unpacked and MD5 sums checked
+
+package 'Formula' successfully unpacked and MD5 sums checked
+
+package 'plotmo' successfully unpacked and MD5 sums checked
+
+package 'checkmate' successfully unpacked and MD5 sums checked
+
+package 'tensorA' successfully unpacked and MD5 sums checked
+
+package 'distributional' successfully unpacked and MD5 sums checked
+
+package 'matrixStats' successfully unpacked and MD5 sums checked
+
+package 'earth' successfully unpacked and MD5 sums checked
+
+package 'dbarts' successfully unpacked and MD5 sums checked
+
+package 'posterior' successfully unpacked and MD5 sums checked
+
+package 'gridExtra' successfully unpacked and MD5 sums checked
+
+package 'voi' successfully unpacked and MD5 sums checked
+
+
+
+The downloaded binary packages are in
+
+	<TEMP>
+
+package 'fs' successfully unpacked and MD5 sums checked
+
+package 'rappdirs' successfully unpacked and MD5 sums checked
+
+package 'sys' successfully unpacked and MD5 sums checked
+
+package 'cachem' successfully unpacked and MD5 sums checked
+
+package 'memoise' successfully unpacked and MD5 sums checked
+
+package 'sass' successfully unpacked and MD5 sums checked
+
+package 'askpass' successfully unpacked and MD5 sums checked
+
+package 'evaluate' successfully unpacked and MD5 sums checked
+
+package 'highr' successfully unpacked and MD5 sums checked
+
+package 'xfun' successfully unpacked and MD5 sums checked
+
+package 'bslib' successfully unpacked and MD5 sums checked
+
+package 'fontawesome' successfully unpacked and MD5 sums checked
+
+package 'jquerylib' successfully unpacked and MD5 sums checked
+
+package 'tinytex' successfully unpacked and MD5 sums checked
+
+package 'curl' successfully unpacked and MD5 sums checked
+
+package 'mime' successfully unpacked and MD5 sums checked
+
+package 'openssl' successfully unpacked and MD5 sums checked
+
+package 'fastmap' successfully unpacked and MD5 sums checked
+
+package 'knitr' successfully unpacked and MD5 sums checked
+
+package 'rmarkdown' successfully unpacked and MD5 sums checked
+
+package 'yaml' successfully unpacked and MD5 sums checked
+
+package 'lazyeval' successfully unpacked and MD5 sums checked
+
+package 'later' successfully unpacked and MD5 sums checked
+
+package 'otel' successfully unpacked and MD5 sums checked
+
+package 'httr' successfully unpacked and MD5 sums checked
+
+package 'base64enc' successfully unpacked and MD5 sums checked
+
+package 'htmltools' successfully unpacked and MD5 sums checked
+
+package 'htmlwidgets' successfully unpacked and MD5 sums checked
+
+package 'crosstalk' successfully unpacked and MD5 sums checked
+
+package 'data.table' successfully unpacked and MD5 sums checked
+
+package 'promises' successfully unpacked and MD5 sums checked
+
+package 'plotly' successfully unpacked and MD5 sums checked
+
+package 'BCEA' successfully unpacked and MD5 sums checked
+
+
+
+The downloaded binary packages are in
+
+	<TEMP>
+
+package 'metafor' successfully unpacked and MD5 sums checked
+
+
+
+The downloaded binary packages are in
+
+	<TEMP>
+
+package 'metadat' successfully unpacked and MD5 sums checked
+
+
+
+The downloaded binary packages are in
+
+	<TEMP>
+
+voi 1.0.3 
+
+BCEA 2.4.83 
+
+metafor 5.2.1 
+
+metadat 1.6.0 
+
+
+##### install.log.err
+also installing the dependencies 'plotrix', 'backports', 'Formula', 'plotmo', 'checkmate', 'tensorA', 'distributional', 'matrixStats', 'earth', 'dbarts', 'posterior', 'gridExtra'
+
+
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/plotrix_3.8-14.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/backports_1.5.1.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/Formula_1.2-6.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/plotmo_3.7.1.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/checkmate_2.3.4.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/tensorA_0.36.2.1.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/distributional_0.9.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/matrixStats_1.5.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/earth_5.3.6.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/dbarts_0.9-34.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/posterior_1.7.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/gridExtra_2.3.1.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/voi_1.0.3.zip'
+
+also installing the dependencies 'fs', 'rappdirs', 'sys', 'cachem', 'memoise', 'sass', 'askpass', 'evaluate', 'highr', 'xfun', 'bslib', 'fontawesome', 'jquerylib', 'tinytex', 'curl', 'mime', 'openssl', 'fastmap', 'knitr', 'rmarkdown', 'yaml', 'lazyeval', 'later', 'otel', 'httr', 'base64enc', 'htmltools', 'htmlwidgets', 'crosstalk', 'data.table', 'promises', 'plotly'
+
+
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/fs_2.1.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/rappdirs_0.3.4.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/sys_3.4.3.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/cachem_1.1.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/memoise_2.0.1.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/sass_0.4.10.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/askpass_1.2.1.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/evaluate_1.0.5.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/highr_0.12.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/xfun_0.62.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/bslib_0.12.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/fontawesome_0.5.3.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/jquerylib_0.1.4.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/tinytex_0.61.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/curl_8.1.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/mime_0.13.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/openssl_2.4.2.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/fastmap_1.2.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/knitr_1.52.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/rmarkdown_2.32.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/yaml_2.3.12.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/lazyeval_0.2.3.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/later_1.4.8.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/otel_0.2.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/httr_1.4.9.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/base64enc_0.1-6.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/htmltools_0.5.9.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/htmlwidgets_1.6.4.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/crosstalk_1.2.2.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/data.table_1.18.6.1.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/promises_1.5.0.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/plotly_4.12.1.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/BCEA_2.4.83.zip'
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/metafor_5.2-1.zip'
+
+Content type 'application/zip' length 5523652 bytes (5.3 MB)
+
+==================================================
+
+downloaded 5.3 MB
+
+
+
+trying URL 'https://cloud.r-project.org/bin/windows/contrib/4.6/metadat_1.6-0.zip'
+
+Content type 'application/zip' length 1097483 bytes (1.0 MB)
+
+==================================================
+
+downloaded 1.0 MB
+
+
+

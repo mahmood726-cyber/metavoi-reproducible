@@ -1,0 +1,3409 @@
+[
+  {
+    "id": "G000",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G001",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G002",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.8",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G003",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G004",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G005",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.8",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G006",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G007",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G008",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.8",
+      "population": "1",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G009",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G010",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G011",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.8",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G012",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G013",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G014",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.8",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G015",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G016",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G017",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.8",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G018",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G019",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G020",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.8",
+      "population": "1",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G021",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G022",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G023",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.8",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G024",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G025",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G026",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.8",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G027",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G028",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G029",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.8",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G030",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G031",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G032",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.8",
+      "population": "1",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G033",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G034",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G035",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.8",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.8",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G036",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G037",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G038",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.3",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G039",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G040",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G041",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.3",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G042",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G043",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G044",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.3",
+      "population": "1",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G045",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G046",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G047",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.3",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G048",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G049",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G050",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.3",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G051",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G052",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G053",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.3",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G054",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G055",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G056",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.3",
+      "population": "1",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G057",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G058",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G059",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.3",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G060",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G061",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G062",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.3",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G063",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G064",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G065",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.3",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G066",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G067",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G068",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.3",
+      "population": "1",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G069",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G070",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G071",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.3",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.3",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G072",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G073",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G074",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.1",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G075",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G076",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G077",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.1",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G078",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G079",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G080",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.1",
+      "population": "1",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G081",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G082",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G083",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.1",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G084",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G085",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G086",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.1",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G087",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G088",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G089",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.1",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G090",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G091",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G092",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.1",
+      "population": "1",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G093",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G094",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G095",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.1",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G096",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G097",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G098",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.1",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G099",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G100",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G101",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.1",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G102",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G103",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G104",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.1",
+      "population": "1",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G105",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G106",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G107",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.1",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.1",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G108",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G109",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G110",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G111",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G112",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G113",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G114",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G115",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G116",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G117",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G118",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G119",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G120",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G121",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G122",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G123",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G124",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G125",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G126",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G127",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G128",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "10",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G129",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G130",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G131",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "10",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G132",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G133",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G134",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "10",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G135",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G136",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G137",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G138",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G139",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G140",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G141",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G142",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G143",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G144",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G145",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G146",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0.2",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G147",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G148",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G149",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0.2",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G150",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G151",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G152",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.1",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0.2",
+      "population": "1",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G153",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G154",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G155",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.02",
+      "tau2": "0.5",
+      "k": "40",
+      "withinVar": "0.5",
+      "mcid": "0.2",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G156",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G157",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G158",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0",
+      "k": "40",
+      "withinVar": "4",
+      "mcid": "0.2",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G159",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G160",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "5000",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G161",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.01",
+      "k": "40",
+      "withinVar": "50",
+      "mcid": "0.2",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "5000",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G162",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G163",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G164",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0.2",
+      "population": "1",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G165",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G166",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G167",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.1",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0.2",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G168",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "1",
+      "horizon": "1",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G169",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "10000",
+      "horizon": "5",
+      "cost": "0",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G170",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0.2",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "0",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G171",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "-0.2",
+      "population": "50000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G172",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0",
+      "population": "1",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G173",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.01",
+      "k": "2",
+      "withinVar": "0.5",
+      "mcid": "0.2",
+      "population": "10000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G174",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G175",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0",
+      "population": "50000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G176",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.1",
+      "k": "2",
+      "withinVar": "4",
+      "mcid": "0.2",
+      "population": "1",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G177",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "-0.2",
+      "population": "10000",
+      "horizon": "1",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G178",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0",
+      "population": "1000000",
+      "horizon": "5",
+      "cost": "500",
+      "discount": "0"
+    },
+    "clicks": []
+  },
+  {
+    "id": "G179",
+    "kind": "grid",
+    "mode": "summary",
+    "inputs": {
+      "theta": "0.2",
+      "se": "0.3",
+      "tau2": "0.5",
+      "k": "2",
+      "withinVar": "50",
+      "mcid": "0.2",
+      "population": "50000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "E_bcg",
+    "kind": "example",
+    "mode": "summary",
+    "inputs": {},
+    "clicks": [
+      "ex-bcg"
+    ]
+  },
+  {
+    "id": "E_statin",
+    "kind": "example",
+    "mode": "summary",
+    "inputs": {},
+    "clicks": [
+      "ex-statin"
+    ]
+  },
+  {
+    "id": "E_sglt2",
+    "kind": "example",
+    "mode": "summary",
+    "inputs": {},
+    "clicks": [
+      "ex-sglt2"
+    ]
+  },
+  {
+    "id": "P_h05",
+    "kind": "probe",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.7141",
+      "se": "0.1787",
+      "tau2": "0.3084",
+      "k": "13",
+      "withinVar": "0.0441",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "0.5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "P_h25",
+    "kind": "probe",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.7141",
+      "se": "0.1787",
+      "tau2": "0.3084",
+      "k": "13",
+      "withinVar": "0.0441",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "2.5",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "P_pop1e6",
+    "kind": "probe",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.7141",
+      "se": "0.1787",
+      "tau2": "0.3084",
+      "k": "13",
+      "withinVar": "0.0441",
+      "mcid": "-0.2",
+      "population": "1e6",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "P_pop25e4",
+    "kind": "probe",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.7141",
+      "se": "0.1787",
+      "tau2": "0.3084",
+      "k": "13",
+      "withinVar": "0.0441",
+      "mcid": "-0.2",
+      "population": "2.5e5",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "P_se0",
+    "kind": "probe",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.7141",
+      "se": "0",
+      "tau2": "0.3084",
+      "k": "13",
+      "withinVar": "0.0441",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "P_tau2neg",
+    "kind": "probe",
+    "mode": "summary",
+    "inputs": {
+      "theta": "-0.7141",
+      "se": "0.1787",
+      "tau2": "-0.1",
+      "k": "13",
+      "withinVar": "0.0441",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "P_thetaempty",
+    "kind": "probe",
+    "mode": "summary",
+    "inputs": {
+      "theta": "",
+      "se": "0.1787",
+      "tau2": "0.3084",
+      "k": "13",
+      "withinVar": "0.0441",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  },
+  {
+    "id": "P_onestudy",
+    "kind": "probe",
+    "mode": "study",
+    "inputs": {
+      "studydata": "-0.5, 0.04, A",
+      "mcid": "-0.2",
+      "population": "1000000",
+      "horizon": "20",
+      "cost": "500",
+      "discount": "0.035"
+    },
+    "clicks": []
+  }
+]

@@ -1,0 +1,121 @@
+"tier","quantity","checks","passed","max_normdiff"
+"A display","bootstrap.CI",190,190,
+"A display","bootstrap.cv",190,190,
+"A display","bootstrap.mean",190,190,
+"A display","dominance.CVaR",190,190,
+"A display","entropy.bits",190,190,
+"A display","entropy.pTreat",190,190,
+"A display","entropy.utilization",190,190,
+"A display","json.decision.pWrongDecision",190,190,
+"A display","json.evpi.discountFactor",190,190,
+"A display","json.evpi.perPatient",190,190,
+"A display","json.evpi.population",190,190,
+"A display","json.evppi.tau2",190,190,
+"A display","json.evppi.theta",190,190,
+"A display","json.evppi.thetaFraction",190,190,
+"A display","json.evsi.evsiPopulation",190,190,
+"A display","json.evsi.netBenefit",190,190,
+"A display","json.evsi.trialCost",190,190,
+"A display","text.Affected population:",190,190,
+"A display","text.Between-study var (tau2):",190,190,
+"A display","text.Break-even N:",190,190,
+"A display","text.conclusion",190,190,
+"A display","text.Cost per patient ($):",190,190,
+"A display","text.Current optimal decision:",190,190,
+"A display","text.Discount factor:",190,190,
+"A display","text.Discount rate:",190,190,
+"A display","text.Dominant parameter:",190,190,
+"A display","text.EVPPI (tau2):",190,190,
+"A display","text.EVPPI (theta):",190,190,
+"A display","text.EVSI at optimal N:",190,190,
+"A display","text.GRADE certainty:",190,190,
+"A display","text.MCID:",190,190,
+"A display","text.Monte Carlo simulations:",190,190,
+"A display","text.Net benefit:",190,190,
+"A display","text.Number of studies (k):",190,190,
+"A display","text.Optimal trial size (N):",190,190,
+"A display","text.P(Wrong decision):",190,190,
+"A display","text.Per-patient EVPI:",190,190,
+"A display","text.Pooled effect (theta):",190,190,
+"A display","text.Population EVPI:",190,190,
+"A display","text.PRNG seed:",190,190,
+"A display","text.Recommendation:",190,190,
+"A display","text.Standard error (SE):",190,190,
+"A display","text.Time horizon (years):",190,190,
+"A display","text.Trial cost at optimal N:",190,190,
+"A display","text.Within-study variance:",190,190,
+"A exact","BCEA.EVPI",190,190,5.9535709695524e-15
+"A exact","bootstrap.ciHigh",190,190,0.0000000000000292641376273345
+"A exact","bootstrap.ciLow",190,190,0.0000000000000389720607507935
+"A exact","bootstrap.mean",190,190,0.0000000000000116898329683763
+"A exact","bootstrap.replicates",95000,95000,0.00000000000480615337800018
+"A exact","breakevenN",190,190,0
+"A exact","decision",190,190,
+"A exact","density.1.x",20429,20429,5.00843540114448e-15
+"A exact","density.1.y",20429,20429,5.06392372924132e-15
+"A exact","density.2.x",17951,17951,4.83881470903692e-15
+"A exact","density.2.y",17951,17951,4.84375313231779e-15
+"A exact","dominance.CDF.1",57000,57000,0
+"A exact","dominance.CDF.2",57000,57000,0
+"A exact","dominance.FSD",190,190,
+"A exact","dominance.grid.1",57000,57000,5.18334402904836e-15
+"A exact","dominance.grid.2",57000,57000,5.18334402904836e-15
+"A exact","dominance.recommendation",190,190,
+"A exact","dominance.SSD",190,190,
+"A exact","dominant",190,190,
+"A exact","entropy.curve.1",1520,1520,8.32667268468867e-16
+"A exact","entropy.curve.2",1520,1520,6.66133814775094e-16
+"A exact","entropy.decision",190,190,6.10622663543836e-16
+"A exact","entropy.N.1",1520,1520,0
+"A exact","entropy.N.2",1520,1520,0
+"A exact","EVPPI.labels",380,380,
+"A exact","EVPPI.perPatient",380,380,9.99200722162641e-16
+"A exact","EVPPI.population",380,380,4.18248352261478e-15
+"A exact","EVPPI.thetaFraction",190,190,1.38777878078145e-15
+"A exact","EVSI.cost",3420,3420,0
+"A exact","EVSI.N",3420,3420,0
+"A exact","EVSI.netBenefit",3420,3420,0.0000000000000845975294666924
+"A exact","EVSI.perPatient",3420,3420,0.000000000605367367345622
+"A exact","EVSI.population",3420,3419,0.0000000100000000026554
+"A exact","example.BCEA.EVPI",1,1,0.000000000000011720130507294
+"A exact","example.voi.EVPI",1,1,0
+"A exact","GRADE",190,190,
+"A exact","inputs.costPerPatient",190,190,0
+"A exact","inputs.discount",190,190,0
+"A exact","inputs.horizon",190,190,0
+"A exact","inputs.k",190,190,0
+"A exact","inputs.mcid",190,190,2.08166817117217e-17
+"A exact","inputs.population",190,190,0
+"A exact","inputs.se",190,190,1.11022302462516e-16
+"A exact","inputs.tau2",190,190,5.27355936696949e-16
+"A exact","inputs.theta",190,190,2.22044604925031e-16
+"A exact","inputs.withinVar",190,190,7.75883940704661e-16
+"A exact","NB.bar",380,380,2.22044604925031e-16
+"A exact","optimalN",190,190,0
+"A exact","pWrong",190,190,0
+"A exact","recommendation",190,190,
+"A exact","refusal.message",4,4,
+"A exact","tornado.1",760,760,0.000000000000587530649035823
+"A exact","tornado.2",760,760,0.000000000000603541316994081
+"A exact","tornado.labels.1",760,760,
+"A exact","tornado.labels.2",760,760,
+"A exact","verdict",190,190,
+"A exact","voi.EVPI",190,190,5.99520433297585e-15
+"A exact","voi.EVPPI.theta",190,190,6.10622663543836e-16
+"B closed form","EVPI",190,188,0.00187738007504712
+"B closed form","EVPPI.theta",190,172,0.000625632689923855
+"B closed form","EVSI",3420,3380,0.00579406213365395
+"C voi/BCEA methods","EVPPI.gam",5,5,0.0000157866793005779
+"C voi/BCEA methods","EVSI.normal_known.gam",90,90,0.000220693041058651
+"D inputs","allowed_refusal",1,1,
+"D inputs","capture.no_runtime_error",195,195,
+"D inputs","capture.present",195,195,
+"D inputs","refusal.no_results",4,4,
+"D inputs","scientific.population",2,2,0
+"D inputs","whole.years.discount",1,1,0
+"D specification","study.vi.ni",43,0,1.91144685882891
+"D specification","unit.variance",3,3,0
+"D structural","at.estimate.closed.form",72,72,2.77555756156289e-17
+"D structural","EVSI.bound",3420,3420,
+"D structural","EVSI.monotone",3230,3230,
+"D structural","tau2.zero.residual",45,45,0

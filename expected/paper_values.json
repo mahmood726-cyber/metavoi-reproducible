@@ -1,0 +1,62 @@
+{
+  "original": {
+    "A exact": {
+      "checks": 433017,
+      "passed": 428890
+    },
+    "A display": {
+      "checks": 8550,
+      "passed": 8211
+    },
+    "B closed form": {
+      "checks": 3800,
+      "passed": 3702
+    },
+    "C voi/BCEA methods": {
+      "checks": 95,
+      "passed": 95
+    },
+    "D structural": {
+      "checks": 6767,
+      "passed": 6752
+    },
+    "D specification": {
+      "checks": 46,
+      "passed": 0
+    },
+    "D inputs": {
+      "checks": 398,
+      "passed": 395
+    }
+  },
+  "fixed": {
+    "A exact": {
+      "checks": 433016,
+      "passed": 433016
+    },
+    "A display": {
+      "checks": 8550,
+      "passed": 8550
+    },
+    "B closed form": {
+      "checks": 3800,
+      "passed": 3740
+    },
+    "C voi/BCEA methods": {
+      "checks": 95,
+      "passed": 95
+    },
+    "D structural": {
+      "checks": 6767,
+      "passed": 6767
+    },
+    "D specification": {
+      "checks": 46,
+      "passed": 3
+    },
+    "D inputs": {
+      "checks": 398,
+      "passed": 398
+    }
+  }
+}

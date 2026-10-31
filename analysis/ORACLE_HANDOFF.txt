@@ -1,0 +1,106 @@
+Oracle handoff ? 2026-10-24
+
+No R or Rscript process was launched in this session. No package installation was attempted.
+All writes were made with Node under metavoi-reproducible. PREREG.md, the page, the harness,
+the input corpus and original captures were not modified.
+
+Checks actually executed:
+- node analysis/test_prng.js: extracted the page's unmodified xoshiro128ss source with a
+  regex and evaluated it in an isolated VM; wrote 20,000 uniforms each for seeds 42, 71,
+  1041 and 5,000 normals for seed 42.
+- The same Node test independently mirrored the R port's 16-bit XOR and GF(2) jump layout:
+  all 60,000 uniforms matched exactly. This verifies the design, NOT execution of the R port.
+- node analysis/static_check.js: all 10 R scripts passed library-bootstrap and lexical
+  delimiter checks. This is not an R parser or an R runtime test.
+
+Manager's deferred commands (working directory: metavoi-reproducible):
+1. Install packages into the lane library if needed, using R/install_lane_packages.R.
+   This script was updated only to resolve its library relative to its own location.
+2. Rscript analysis/test_prng.R
+   Checks the actual R vector stream against scalar R and Node, normals against Node,
+   nonzero jump offsets and alternate substream lengths. Generates/caches all streams
+   and reports elapsed time. Stream-generation time has NOT been measured yet.
+3. Rscript analysis/test_oracle_base.R
+   Base-R oracle and formatting/refusal smoke tests; requires no voi/BCEA/metafor.
+4. Rscript R/study_runs.R
+   Requires metafor, metadat and jsonlite. Writes corpus/study_runs.json and
+   corpus/study_meta.json, and prints every retained magnesium-study row.
+5. Capture the generated study runs with the existing harness. Its CLI accepts the
+   summary corpus plus study corpus; a combined capture or nonoverlapping capture files
+   can be passed to validate.R. Do not pass duplicate run IDs.
+6. Set METAVOI_PIN_NOW=1 for the first validation, then:
+   Rscript validate.R captured/original_summary.json captured/original_study.json
+   Or use one combined capture instead. Unset METAVOI_PIN_NOW afterward.
+   Required versions: R 4.6.0, voi 1.0.3, BCEA 2.4.83. metafor/metadat remain TO_PIN
+   until the manager records actual installed versions. jsonlite is also required.
+7. Rscript analysis/plant_defects.R <the same capture file(s)>
+   Writes three planted captures and compares each. Requires the original targeted
+   assertion to pass before the mutation and fail afterward, even if other baseline
+   assertions fail. Writes checks.csv/summary.csv under results/<label>/.
+
+No study JSON, R-generated caches, checks.csv, summary.csv, planted captures or R test
+results have been generated during this session. All R runtime results remain pending.
+
+Observation limits (fail closed; no relaxation of PREREG):
+The unchanged page/harness exposes EVPI per patient/population and the discount factor
+only as rounded displays. CVaR and P(treat) are also rounded displays. Their full-precision
+Tier A comparisons cannot be recovered from this capture. compare.R emits explicit failing
+unobservable.* rows as well as the actual display checks. Tier B EVPI also fails closed
+because the raw estimate is not captured. At population scale zero, per-patient EVSI and
+EVPPI cannot be recovered from the population charts and are marked unobservable.
+A manager must resolve these observability gaps under the binding preregistration before
+claiming a complete passing exact gate; these failures are not arithmetic defect findings.
+P(wrong) is recoverable: its multiples of 1/50,000 are preserved by six decimal places.
+
+Source-inspection findings to assess in the later R run:
+- The page's normalCDF does not implement R's exact normal CDF; entropy is intentionally
+  referenced to pnorm, as required by PREREG.
+- parseInt misreads scientific-notation population inputs.
+- horizon 0.5 is floored to zero and accepted by the page; the input check requires
+  refusal or a positive discount factor.
+- Study-mode withinVar is k / sum(1/vi), while the specification requires
+  sum(ni) / sum(1/vi). Both conventions are recorded separately. Tier A reproduces the
+  page convention; Tier D checks the requested per-patient convention and vi*ni probes.
+- Independent seeds for full EVPI and EVPPI can leave a nonzero residual at tau2=0;
+  the separate structural check demands exactly zero.
+These are not reported as executed R test results.
+
+Implementation notes:
+- The oracle does not load the page, captures or Node reference draws to compute results.
+  Only the development PRNG test loads the Node fixture.
+- PRNG transition matrices are 128 by 128 over GF(2), with repeated squaring and
+  vectorised substreams concatenated in the original sequence order.
+- Bootstrap uniforms are cached in 50,000-value blocks (b-major offsets), keeping memory
+  bounded. Summations use explicit left-to-right additions where the page does, including
+  bootstrap normalisation and weighted values, to avoid changing cancellation/optimal-N
+  behaviour. Full-corpus execution may therefore take substantial time.
+- Core and package results are cached independently of captures and invalidated by
+  implementation hashes, inputs and package pins. Cache files are gitignored.
+- voi method outputs use the documented evppi/evsi columns; BCEA uses its evi output at
+  k=1 with effects equal to NB and zero costs. Runtime compatibility with the pinned
+  installations still needs the manager's R run.
+
+API references consulted:
+https://chjackson.github.io/voi/reference/evpi.html
+https://chjackson.github.io/voi/reference/evppi.html
+https://chjackson.github.io/voi/reference/evsi.html
+https://n8thangreen.github.io/BCEA/reference/bcea.html
+https://wviechtb.github.io/metadat/reference/dat.egger2001.html
+
+Files written in this session (all relative to metavoi-reproducible):
+.gitignore
+R/prng.R
+R/oracle.R
+R/study_runs.R
+R/compare.R
+R/versions.R
+R/pinned_versions.csv
+R/install_lane_packages.R (modified)
+validate.R
+analysis/test_prng.js
+analysis/test_prng.R
+analysis/prng_reference_node.json
+analysis/test_oracle_base.R
+analysis/plant_defects.R
+analysis/static_check.js
+analysis/ORACLE_HANDOFF.txt

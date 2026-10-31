@@ -1,0 +1,99 @@
+{
+  "id": "W_summary",
+  "edge_version": {
+    "protocolVersion": "1.3",
+    "product": "Edg/155.0.4283.62",
+    "revision": "@aa3a7406ba8c53a83536df539f07124d73c899bd",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+    "jsVersion": "15.5.9.7"
+  },
+  "page_sha256": "7b12f0c3031c74cf79c55d411111cb006155212a20fceea9228b33c65b336399",
+  "inputs": {
+    "theta": "-0.85230220841839976",
+    "se": "0.19810920511636193",
+    "tau2": "0.15284064937906652",
+    "k": "15",
+    "withinVar": "60.526343493640866",
+    "mcid": "-0.051293294387550578",
+    "population": "100000",
+    "horizon": "10",
+    "cost": "2000",
+    "discount": "0.035000000000000003"
+  },
+  "started": "2026-10-31T10:34:26.112Z",
+  "completed": "2026-10-31T10:34:33.895Z",
+  "device_scale_factor": 3,
+  "chart_count": 9,
+  "report_json_text": "{\n  \"truthcert\": {\n    \"version\": \"1.0.0\",\n    \"generator\": \"MetaVoI\",\n    \"timestamp\": \"2026-10-31T10:34:31.600Z\",\n    \"inputHash\": \"2c0c6b3f3ebef0e451cfb876680ea7074801afc42167da2722391d7ae1d8b84e\",\n    \"hashAlgorithm\": \"SHA-256\",\n    \"prng\": {\n      \"algorithm\": \"xoshiro128**\",\n      \"seed\": 42,\n      \"simulations\": 50000\n    }\n  },\n  \"inputs\": {\n    \"theta\": -0.8523022084183998,\n    \"se\": 0.19810920511636193,\n    \"tau2\": 0.15284064937906652,\n    \"k\": 15,\n    \"withinVar\": 60.526343493640866,\n    \"mcid\": -0.05129329438755058,\n    \"population\": 100000,\n    \"horizon\": 10,\n    \"costPerPatient\": 2000,\n    \"discount\": 0.035\n  },\n  \"results\": {\n    \"decision\": {\n      \"currentOptimal\": \"Treat\",\n      \"pWrongDecision\": 0.0337,\n      \"gradeCertainty\": \"HIGH\",\n      \"recommendation\": \"Strong recommendation warranted\"\n    },\n    \"evpi\": {\n      \"perPatient\": 0.00598,\n      \"population\": 5147.7,\n      \"discountFactor\": 8.607687\n    },\n    \"evppi\": {\n      \"theta\": 0,\n      \"tau2\": 4798.25,\n      \"thetaFraction\": 0,\n      \"dominantParameter\": \"heterogeneity\"\n    },\n    \"evsi\": {\n      \"optimalN\": 10,\n      \"evsiPopulation\": 0,\n      \"trialCost\": 20000,\n      \"netBenefit\": -20000,\n      \"breakevenN\": null\n    }\n  },\n  \"validation\": {\n    \"status\": \"CERTIFIED\",\n    \"checks\": [\n      {\n        \"name\": \"input_hash_verified\",\n        \"pass\": true\n      },\n      {\n        \"name\": \"deterministic_prng\",\n        \"pass\": true\n      },\n      {\n        \"name\": \"evpi_non_negative\",\n        \"pass\": true\n      },\n      {\n        \"name\": \"evsi_bounded_by_evpi\",\n        \"pass\": true\n      },\n      {\n        \"name\": \"p_wrong_in_range\",\n        \"pass\": true\n      }\n    ]\n  }\n}",
+  "stat_cards": [
+    "3.4%P(Wrong Decision)",
+    "HIGHGRADE Certainty",
+    "TreatCurrent Optimal Decision",
+    "-0.8523Pooled Effect (theta)",
+    "$5.1KPopulation EVPI",
+    "$0Per-Patient EVPI",
+    "$0EVPPI (theta)",
+    "$4.8KEVPPI (tau2)",
+    "10Optimal Trial Size (N)",
+    "$0EVSI at Optimal N",
+    "$-20.0KNet Benefit at Optimal N",
+    "N/ABreak-Even N",
+    "NoFSD Holds",
+    "NoSSD Holds",
+    "-0.0798CVaR (5% Treat)",
+    "Weak: treat has higher expected NB but no dominanceRecommendation",
+    "0.213Decision Entropy (bits)",
+    "21.3%Channel Utilization",
+    "96.6%P(Treat Optimal)",
+    "$5.1KMean EVPI (Pop)",
+    "$4.8K - $5.4K95% Credible Interval",
+    "3.2%CV (Reliability)"
+  ],
+  "card_texts": {
+    "decision-stats": "3.4%P(Wrong Decision)HIGHGRADE CertaintyTreatCurrent Optimal Decision-0.8523Pooled Effect (theta)",
+    "evpi-stats": "$5.1KPopulation EVPI$0Per-Patient EVPI$0EVPPI (theta)$4.8KEVPPI (tau2)",
+    "evsi-stats": "10Optimal Trial Size (N)$0EVSI at Optimal N$-20.0KNet Benefit at Optimal NN/ABreak-Even N",
+    "evsi-verdict": "Further Research May Not Be Cost-EffectiveAt no trial size does the expected value of sample information exceed the cost of conducting the trial. The maximum net benefit is $-20.0K at N=10. Consider whether current evidence is sufficient for decision-making.",
+    "dominance-stats": "NoFSD HoldsNoSSD Holds-0.0798CVaR (5% Treat)Weak: treat has higher expected NB but no dominanceRecommendation",
+    "entropy-stats": "0.213Decision Entropy (bits)21.3%Channel Utilization96.6%P(Treat Optimal)",
+    "bootstrap-stats": "$5.1KMean EVPI (Pop)$4.8K - $5.4K95% Credible Interval3.2%CV (Reliability)"
+  },
+  "figures": [
+    {
+      "file": "figures/png/fig1.png",
+      "tab": "tab-decision",
+      "clip": {
+        "x": 92.5,
+        "y": 127.390625,
+        "width": 1200,
+        "height": 1337.96875,
+        "scale": 1
+      },
+      "timestamp": "2026-10-31T10:34:32.669Z"
+    },
+    {
+      "file": "figures/png/fig2.png",
+      "tab": "tab-evpi",
+      "clip": {
+        "x": 92.5,
+        "y": 127.390625,
+        "width": 1200,
+        "height": 910.484375,
+        "scale": 1
+      },
+      "timestamp": "2026-10-31T10:34:33.143Z"
+    },
+    {
+      "file": "figures/png/fig3.png",
+      "tab": "tab-evsi",
+      "clip": {
+        "x": 92.5,
+        "y": 127.390625,
+        "width": 1200,
+        "height": 1480.1875,
+        "scale": 1
+      },
+      "timestamp": "2026-10-31T10:34:33.895Z"
+    }
+  ]
+}

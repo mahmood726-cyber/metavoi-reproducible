@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this validation archive."
+title: "Value of information from a meta-analysis in the browser: validation of MetaVoI against the R packages voi and BCEA"
+type: software
+authors:
+  - family-names: Ahmad
+    given-names: Mahmood
+version: 1.0.0
+license: MIT
+abstract: "Validation of MetaVoI: original <N_ORIGINAL>/<N> and fixed <N_FIXED>/<N> checks pass (counts pending gate output). Subject app/metavoi.html at commit 95860bb0f4e524650a84003f0737f0da2c2553ed plus app/fix.patch reproduces branch f1000/p38-metavoi commit b082ab8 (tests aed8f0f), not merged. MetaVoI is a separate repository, not in allmeta. Series release <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>."
+references:
+  - type: software
+    title: MetaVoI
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    url: https://github.com/mahmood726-cyber/metavoi
+    notes: "isDerivedFrom; app/metavoi.html at 95860bb0f4e524650a84003f0737f0da2c2553ed plus app/fix.patch = branch f1000/p38-metavoi commit b082ab8; not merged"
+  - type: software
+    title: allmeta series release
+    authors:
+      - family-names: Ahmad
+        given-names: Mahmood
+    version: "<ALLMETA_RELEASE>"
+    url: "<ALLMETA_RELEASE>"
+    notes: "isPartOf; series release pending; DOI <ALLMETA_RELEASE_DOI>"

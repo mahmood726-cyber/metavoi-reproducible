@@ -1,0 +1,8 @@
+##### oracle_base.meta
+START 2026-10-31T09:11:02.7210336+00:00 freeGB=4.93816757202148
+END 2026-10-31T09:11:09.9017533+00:00 elapsed_s=7.1696739 exit=0
+
+##### oracle_base.log
+Base-R oracle smoke checks PASS; elapsed 6.33 seconds
+
+##### oracle_base.log.err

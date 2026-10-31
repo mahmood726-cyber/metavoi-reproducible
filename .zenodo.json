@@ -1,0 +1,30 @@
+{
+  "title": "Value of information from a meta-analysis in the browser: validation of MetaVoI against the R packages voi and BCEA",
+  "creators": [
+    {
+      "name": "Ahmad, Mahmood"
+    }
+  ],
+  "version": "1.0.0",
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/mahmood726-cyber/metavoi",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    },
+    {
+      "identifier": "<ALLMETA_RELEASE>",
+      "relation": "isPartOf",
+      "scheme": "url"
+    },
+    {
+      "identifier": "<ALLMETA_RELEASE_DOI>",
+      "relation": "isPartOf",
+      "scheme": "doi"
+    }
+  ],
+  "description": "Validation of MetaVoI: original <N_ORIGINAL>/<N> and fixed <N_FIXED>/<N> checks pass (counts pending gate output). Subject app/metavoi.html at commit 95860bb0f4e524650a84003f0737f0da2c2553ed plus app/fix.patch reproduces branch f1000/p38-metavoi commit b082ab8 (tests aed8f0f), not merged. MetaVoI is a separate repository, not in allmeta. Series release <ALLMETA_RELEASE>; DOI <ALLMETA_RELEASE_DOI>."
+}

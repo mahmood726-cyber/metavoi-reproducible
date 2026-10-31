@@ -1,0 +1,8 @@
+##### figcap.meta
+START 2026-10-31T10:34:26.0342192+00:00 freeGB=5.74504852294922
+END 2026-10-31T10:34:34.1799955+00:00 elapsed_s=8.1278128 exit=0
+
+##### figcap.log
+Captured fig1, fig2, fig3 and figures/capture_log.json
+
+##### figcap.log.err

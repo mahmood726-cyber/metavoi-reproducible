@@ -1,0 +1,9 @@
+##### test_prng.meta
+START 2026-10-31T09:07:42.5394793+00:00 freeGB=4.57244110107422
+END 2026-10-31T09:07:45.7764364+00:00 elapsed_s=3.2080334 exit=1
+
+##### test_prng.log
+
+##### test_prng.log.err
+Error: identical(fast, ref$uniforms[[as.character(seed)]]) is not TRUE
+Execution halted

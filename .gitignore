@@ -1,0 +1,6 @@
+cache/
+__pycache__/
+figures/.edge-profile/
+probe.txt
+results/*/checks.csv
+captured/planted_*.json

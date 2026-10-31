@@ -1,0 +1,28 @@
+##### recap_original.meta
+START 2026-10-31T09:12:19.8394838+00:00 freeGB=3.74534606933594
+END 2026-10-31T09:16:56.8083485+00:00 elapsed_s=276.9515746 exit=0
+
+##### recap_original.log
+{"runs":191,"runs_with_alerts":4,"errors":0,"wall_seconds":275.95097009999995,"G000_plot_keys":["chart-posterior","chart-netbenefit","chart-evppi","chart-evsi","chart-netben","chart-sensitivity-tornado","chart-dominance-cdf","chart-entropy-reduction","chart-bootstrap-hist"],"G000_EVSI_first_three_y":[0,0,0.000008094211869202894]}
+
+##### recap_original.log.err
+Completed 10/191
+Completed 20/191
+Completed 30/191
+Completed 40/191
+Completed 50/191
+Completed 60/191
+Completed 70/191
+Completed 80/191
+Completed 90/191
+Completed 100/191
+Completed 110/191
+Completed 120/191
+Completed 130/191
+Completed 140/191
+Completed 150/191
+Completed 160/191
+Completed 170/191
+Completed 180/191
+Completed 190/191
+Completed 191/191

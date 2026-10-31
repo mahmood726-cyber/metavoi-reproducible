@@ -1,0 +1,9 @@
+##### test_prng2.meta
+START 2026-10-31T09:09:17.3542734+00:00 freeGB=4.94134902954102
+END 2026-10-31T09:10:34.1691770+00:00 elapsed_s=76.8071547 exit=0
+
+##### test_prng2.log
+PRNG: 60000 uniforms exact; 5000 normals within 2e-14; jump offsets and lengths PASS
+All streams generated/cached in 72.11 seconds (warm cache if present)
+
+##### test_prng2.log.err

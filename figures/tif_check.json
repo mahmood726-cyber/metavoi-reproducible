@@ -1,0 +1,44 @@
+[
+  {
+    "file": "figures/tif/fig1.tif",
+    "mode": "RGB",
+    "compression": "tiff_lzw",
+    "dpi": [
+      300.0,
+      300.0
+    ],
+    "size": [
+      3000,
+      3342
+    ],
+    "passed": true
+  },
+  {
+    "file": "figures/tif/fig2.tif",
+    "mode": "RGB",
+    "compression": "tiff_lzw",
+    "dpi": [
+      300.0,
+      300.0
+    ],
+    "size": [
+      3000,
+      2275
+    ],
+    "passed": true
+  },
+  {
+    "file": "figures/tif/fig3.tif",
+    "mode": "RGB",
+    "compression": "tiff_lzw",
+    "dpi": [
+      300.0,
+      300.0
+    ],
+    "size": [
+      3000,
+      3700
+    ],
+    "passed": true
+  }
+]

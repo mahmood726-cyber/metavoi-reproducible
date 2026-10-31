@@ -1,0 +1,23 @@
+##### study_runs.meta
+START 2026-10-31T09:11:14.4043360+00:00 freeGB=4.52173233032227
+END 2026-10-31T09:11:18.5154391+00:00 elapsed_s=4.0928406 exit=0
+
+##### study_runs.log
+        study year ai  n1i  ci  n2i
+       Morton 1984  1   40   2   36
+    Rasmussen 1986  9  135  23  135
+        Smith 1986  2  200   7  200
+      Abraham 1987  1   48   1   46
+    Feldstedt 1988 10  150   8  148
+     Shechter 1989  1   59   9   56
+ Ceremuzynski 1989  1   25   3   23
+    Bertschat 1989  0   22   1   21
+        Singh 1990  6   76  11   75
+      Pereira 1990  1   27   7   27
+     Shechter 1991  2   89  12   80
+         Golf 1991  5   23  13   33
+    Thogersen 1991  4  130   8  122
+      LIMIT-2 1992 90 1159 118 1157
+     Shechter 1995  4  107  17  108
+
+##### study_runs.log.err
